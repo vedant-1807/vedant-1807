@@ -76,4 +76,4 @@ A supervisor routes each message to CBT, mood-tracking, crisis-detection or reso
   <img src="https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white" alt="GCP">
 </p>
 
-<p align="center"><i>Currently: deploying Returns Desk and contributing to open-source agent tooling (tracing, evals, RAG).</i></p>
+
