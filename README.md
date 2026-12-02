@@ -1,4 +1,4 @@
-<h1 align="center">Hi!! i'm vedant 👋</h1>
+<h1 align="center">Hi!! I'm Vedant 👋</h1>
 
 <p align="center">
   i build AI agents that are allowed to touch real things 🤖<br>
