@@ -1,7 +1,7 @@
 <h1 align="center">Hey!!!! I'm Vedant 👋</h1>
 
 <p align="center">
-  <b>AI Engineer</b> building LLM agents, RAG systems and the evals that prove they work.<br>
+  <b>AI Engineer, Software Engineer </b> building LLM agents, RAG systems and the evals that prove they work.<br>
   MS Applied Data Science @ USC · San Francisco · Open to AI Engineer and Forward Deployed Engineer roles
 </p>
 
