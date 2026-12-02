@@ -32,11 +32,12 @@
 
 ### 🧰 toolbox
 
-- 🐍 **languages** · `python` `java` `typescript` `javascript` `c++` `scala` `go` `sql` `bash`
-- 🤖 **agents & llms** · `langgraph` `langchain` `mcp` `llamaindex` `hugging face` `vllm` `ollama` `openai api` `anthropic api` `lora / qlora` `langsmith` `deepeval` `guardrails`
-- 🧠 **ml & vision** · `pytorch` `tensorflow` `keras` `scikit-learn` `xgboost` `opencv` `yolov8` `numpy` `pandas` `mlflow`
-- 🔎 **retrieval & data** · `pgvector` `chromadb` `faiss` `pinecone` `opensearch` `bm25 + reranking` `postgres` `mysql` `mongodb` `redis` `snowflake` `duckdb` `spark` `kafka` `airflow`
-- 🌐 **web** · `fastapi` `flask` `django` `next.js` `react` `node.js` `express` `streamlit`
-- ☁️ **cloud & devops** · `aws` `gcp` `azure` `docker` `kubernetes` `terraform` `github actions` `pytest` `playwright`
+- 🐍 **languages** · `python` `java` `typescript` `javascript` `c++` `c#` `scala` `go` `rust` `kotlin` `swift` `sql` `bash` `matlab` `html/css`
+- 🤖 **agents & llms** · `langgraph` `langchain` `mcp` `llamaindex` `hugging face transformers` `vllm` `ollama` `openai api` `anthropic api` `groq` `llama-3` `lora / qlora` `prompt engineering` `tool calling` `structured outputs` `guardrails` `langsmith` `deepeval` `llm-as-judge evals`
+- 🧠 **ml & vision** · `pytorch` `tensorflow` `keras` `scikit-learn` `xgboost` `opencv` `yolov8` `resnet` `faster r-cnn` `onnx runtime` `nltk` `numpy` `pandas` `scipy` `mlflow` `model monitoring`
+- 🔎 **retrieval & data** · `pgvector` `chromadb` `faiss` `pinecone` `opensearch` `bm25 + cross-encoder reranking` `postgres` `mysql` `sqlite` `mongodb` `redis` `dynamodb` `hbase` `snowflake` `duckdb` `databricks` `spark` `hadoop` `mapreduce` `kafka` `airflow` `etl`
+- 📊 **analytics & viz** · `tableau` `power bi` `excel` `matplotlib` `seaborn` `plotly` `dash` `statistics` `time series`
+- 🌐 **web & apps** · `fastapi` `flask` `django` `rest apis` `next.js` `react` `react native` `angular` `node.js` `express` `bootstrap` `streamlit` `firebase` `selenium` `beautifulsoup`
+- ☁️ **cloud & devops** · `aws` `gcp` `vertex ai` `azure` `azure service bus` `docker` `kubernetes` `terraform` `linux` `git` `github actions` `jenkins` `ci/cd` `pytest` `playwright` `microservices`
 
 <p align="center">✨ evals first, vibes second ✨</p>
