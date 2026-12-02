@@ -32,6 +32,11 @@
 
 ### 🧰 toolbox
 
-`python` `langgraph` `mcp` `fastapi` `postgres + pgvector` `pytorch` `docker` `aws`
+- 🐍 **languages** · `python` `java` `typescript` `javascript` `c++` `scala` `go` `sql` `bash`
+- 🤖 **agents & llms** · `langgraph` `langchain` `mcp` `llamaindex` `hugging face` `vllm` `ollama` `openai api` `anthropic api` `lora / qlora` `langsmith` `deepeval` `guardrails`
+- 🧠 **ml & vision** · `pytorch` `tensorflow` `keras` `scikit-learn` `xgboost` `opencv` `yolov8` `numpy` `pandas` `mlflow`
+- 🔎 **retrieval & data** · `pgvector` `chromadb` `faiss` `pinecone` `opensearch` `bm25 + reranking` `postgres` `mysql` `mongodb` `redis` `snowflake` `duckdb` `spark` `kafka` `airflow`
+- 🌐 **web** · `fastapi` `flask` `django` `next.js` `react` `node.js` `express` `streamlit`
+- ☁️ **cloud & devops** · `aws` `gcp` `azure` `docker` `kubernetes` `terraform` `github actions` `pytest` `playwright`
 
 <p align="center">✨ evals first, vibes second ✨</p>
