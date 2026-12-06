@@ -1,7 +1,7 @@
 <h1 align="center">Hi!! I'm Vedant 👋</h1>
 
 <p align="center">
-  i build AI agents that are allowed to touch real things 🤖<br>
+  I build AI agents that are allowed to touch real things 🤖<br>
   MS Applied Data Science @ USC · San Francisco 🌉
 </p>
 
