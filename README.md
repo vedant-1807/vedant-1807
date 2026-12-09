@@ -13,11 +13,11 @@
 
 ### 🙋 about me
 
-- 🎓 grad student at USC, studying applied data science
+- 🎓 Graduated from USC with MS in Applied Aata Science
 - 🤖 AI engineer at heart: LLM agents, RAG and the evals that keep them honest
-- 🧪 interned on RAG and computer vision teams, published a paper with IEEE along the way
-- 💼 open to AI Engineer and Forward Deployed Engineer roles
-- ☕ currently in SF, probably debugging a tool call
+- 🧪 Interned on RAG and computer vision teams, published a paper with IEEE along the way, check out my Open Source
+- 💼 Open to AI Engineer and Forward Deployed Engineer roles
+- ☕ Currently in SF, probably debugging a tool call
 
 ### 🧸 things i've made
 
